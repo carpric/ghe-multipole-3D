@@ -1,4 +1,4 @@
-# 3D transient multipole expansion for ground heat exchangers
+# A three-dimensional transient multipole expansion for ground heat exchangers of finite length under groundwater flow
 
 The three-dimensional model calculates the fluid temperature and heat transfer rate along each pipe of a single or parallel U-tube ground heat exchanger. For a prescribed load at the borehole head, it determines how heat diffusion beyond the two ends of the borehole affects the return temperature, with or without steady horizontal groundwater flow.
 
