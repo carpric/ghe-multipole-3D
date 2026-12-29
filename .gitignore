@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.DS_Store
+/results/
+/data/
+*.xls
+*.xlsx
+/build/

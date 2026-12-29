@@ -1,0 +1,21 @@
+{
+  "length_m": 100,
+  "cover_m": 4,
+  "radius_m": 0.075,
+  "inner_radius_m": 0.0131,
+  "outer_radius_m": 0.016,
+  "pipe_centers_m": [[-0.03, 0], [0.03, 0]],
+  "pipe_resistance_mK_W": 0.08502479461047975,
+  "ground_conductivity_W_mK": 2.5,
+  "grout_conductivity_W_mK": 1.5,
+  "ground_capacity_J_m3K": 2500000,
+  "grout_capacity_J_m3K": 2400000,
+  "fluid_capacity_J_m3K": 4180000,
+  "fluid_specific_heat_J_kgK": 4180,
+  "initial_C": 12,
+  "flow_kg_s": 0.30,
+  "fractions": [1.0],
+  "Pe": 0.02,
+  "heat_W_m": 40,
+  "ends": "finite"
+}
