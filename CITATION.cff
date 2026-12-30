@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the software version used in your calculations."
-title: "3D transient multipole expansion for ground heat exchangers"
+title: "A three-dimensional transient multipole method for ground heat exchangers with groundwater advection"
 authors:
   - family-names: Prieto
     given-names: Carlos
