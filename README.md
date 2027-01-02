@@ -1,4 +1,6 @@
-# A three-dimensional transient multipole method for ground heat exchangers with groundwater advection
+# Three-dimensional transient multipole expansion for ground heat exchangers under groundwater flow
+
+This repository contains the implementation and verification data for the method described in the [manuscript by Carlos Prieto (2026, PDF)](manuscript/Prieto-2026-3D-Multipoles.pdf).
 
 The three-dimensional model calculates the fluid temperature and heat transfer rate along each pipe of a single or parallel U-tube ground heat exchanger. For a prescribed load at the borehole head, it determines how heat diffusion beyond the two ends of the borehole affects the return temperature, with or without steady horizontal groundwater flow.
 
@@ -88,4 +90,4 @@ Add `--workbook /path/to/data_bhe.xls` to include the laboratory experiment. To 
 - [verification](verification/) implements the independent FE reference.
 - [reference](reference/) contains computed histories and expected numerical results. The solver can compute a new case without this directory.
 
-Please cite the software using [CITATION.cff](CITATION.cff). The code is provided under the [MIT license](LICENSE). The experimental workbook is distributed separately by its authors.
+Please cite the software using [CITATION.cff](CITATION.cff). The [MIT license](LICENSE) applies only to the software and its documentation. The experimental workbook is distributed separately by its authors.
